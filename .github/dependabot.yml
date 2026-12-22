@@ -62,6 +62,10 @@ updates:
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
+    ignore:
+      # v2 needs Changesets CLI v3, which needs Yarn 4. Remove once both are upgraded.
+      - dependency-name: "changesets/action"
+        update-types: ["version-update:semver-major"]
     schedule:
       interval: "weekly"
       day: "monday"
