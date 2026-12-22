@@ -98,15 +98,20 @@ function classify(pr) {
       run &&
       json(['api', `repos/${REPO}/actions/runs/${run}`]).run_attempt === 1
     ) {
-      act(`Re-running failed checks of #${pr.number}`, [
-        'run',
-        'rerun',
-        run,
-        '--failed',
-        '-R',
-        REPO,
-      ]);
-      return ['waiting', 'checks failed, re-running once'];
+      try {
+        act(`Re-running failed checks of #${pr.number}`, [
+          'run',
+          'rerun',
+          run,
+          '--failed',
+          '-R',
+          REPO,
+        ]);
+        return ['waiting', 'checks failed, re-running once'];
+      } catch (error) {
+        // GitHub refuses to re-run old runs, for example.
+        console.log(`Could not re-run #${pr.number}: ${error.message}`);
+      }
     }
     return ['human', `${REQUIRED_CHECK} fails`];
   }
