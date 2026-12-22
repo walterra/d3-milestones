@@ -1301,12 +1301,12 @@
     prettier "^2.7.1"
 
 "@chromatic-com/storybook@^5.3.0":
-  version "5.4.0"
-  resolved "https://registry.yarnpkg.com/@chromatic-com/storybook/-/storybook-5.4.0.tgz#0040f394617591162c126008766aa50643e32e6e"
-  integrity sha512-U4Rny8H6BBa8uiRMnL0CFZyqZ0MWogN/szlMugsInfSnX+PtrLCVp2kjrvaG9bv6X5xSgHpnmepOzLm8+QFseA==
+  version "5.6.1"
+  resolved "https://registry.yarnpkg.com/@chromatic-com/storybook/-/storybook-5.6.1.tgz#82070b72f090dc21e9d9f36ed57ce380889e72a3"
+  integrity sha512-5MspKOlhebkAqpPLdqGm9SdOeg0icyv96mVq8CtjpqCqKmVV5o+WTxidcSyXcgN6UKSxYqEF2V8fDy9mUu1F7A==
   dependencies:
     "@neoconfetti/react" "^1.0.0"
-    chromatic "^18.0.1"
+    chromatic "^18.12.1"
     jsonfile "^6.1.0"
     strip-ansi "^7.1.0"
 
@@ -2672,30 +2672,30 @@
   resolved "https://registry.yarnpkg.com/@socket.io/component-emitter/-/component-emitter-3.1.2.tgz#821f8442f4175d8f0467b9daf26e3a18e2d02af2"
   integrity sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==
 
-"@storybook/addon-docs@10.6.2":
-  version "10.6.2"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-docs/-/addon-docs-10.6.2.tgz#393910044c4743f7fb1b48a9bd19012c205975cd"
-  integrity sha512-f7Rv/rzX1sk4lUDTeoIRkXWcWvNwLv7vBnfpFGb3f88MliB+M4ZekGKNiKtrmi44uLFt52gzwwPzj2eGDu0DQQ==
+"@storybook/addon-docs@10.6.10":
+  version "10.6.10"
+  resolved "https://registry.yarnpkg.com/@storybook/addon-docs/-/addon-docs-10.6.10.tgz#1da7cc19113b59c22413012f703607310ab4613d"
+  integrity sha512-gz4RJ4Db2JL4QuaeEeFSCtOUOKSdwXYcDqZstdBpOhaTf2QA2F1D6K0dLhfhsRhANkqyLXEQY8FF16AW/F26Jg==
   dependencies:
     "@mdx-js/react" "^3.0.0"
     "@storybook/icons" "^2.0.2"
-    "@storybook/react-dom-shim" "10.6.2"
+    "@storybook/react-dom-shim" "10.6.10"
     react "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
     react-dom "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
     ts-dedent "^2.0.0"
     unplugin "^2.3.5"
 
-"@storybook/addon-links@10.6.2":
-  version "10.6.2"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-10.6.2.tgz#94cb1fef550acad564836cd86abe4b8fad525d38"
-  integrity sha512-pWwWp+KAcqdX9Cg5i3yGaKcD3+7OEDhHkaiYv8GHv1JIOl7Ao/CaoY07or8BdM785akOqxk5Z+UrY7zNKZJ6Gw==
+"@storybook/addon-links@10.6.10":
+  version "10.6.10"
+  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-10.6.10.tgz#33d014e06849da992317d07fbc0c5316a2680356"
+  integrity sha512-2klfcLQ5GcHJTLz501INxFOmY4JXvE5DhvBWBaWGVHnU2QcgqvhvanesEpfrL1fthOAyqi33sOjkqFnnAQNOoA==
   dependencies:
     "@storybook/global" "^5.0.0"
 
-"@storybook/builder-vite@10.6.2":
-  version "10.6.2"
-  resolved "https://registry.yarnpkg.com/@storybook/builder-vite/-/builder-vite-10.6.2.tgz#390a8d9e4936317c72a9a0193db7eec1c2489e3a"
-  integrity sha512-SzeQEGjvybdhP2coF4aIX6JX/7rZTrQCpRU3vAEO/R98Vr3xM8jdg7a3nvt91TeF/P8iWqljLIpaDjTdk2r/sQ==
+"@storybook/builder-vite@10.6.10":
+  version "10.6.10"
+  resolved "https://registry.yarnpkg.com/@storybook/builder-vite/-/builder-vite-10.6.10.tgz#e6a6653bc0fe06b3af5fe88bebc133908f3ece3a"
+  integrity sha512-5FfqL6PR1pqn6rW/4o9OGjKppfIR56QfDfChvoQcm3Ib2TjSCFM3ZhNZRpFHygFi1gCUb8tXBDdM/PNioRpXQQ==
   dependencies:
     ts-dedent "^2.0.0"
 
@@ -2704,18 +2704,18 @@
   resolved "https://registry.yarnpkg.com/@storybook/global/-/global-5.0.0.tgz#b793d34b94f572c1d7d9e0f44fac4e0dbc9572ed"
   integrity sha512-FcOqPAXACP0I3oJ/ws6/rrPT9WGhu915Cg8D02a9YxLo0DE9zI+a9A5gRGvmQ09fiWPukqI8ZAEoQEdWUKMQdQ==
 
-"@storybook/html-vite@10.6.2":
-  version "10.6.2"
-  resolved "https://registry.yarnpkg.com/@storybook/html-vite/-/html-vite-10.6.2.tgz#e6a21da5a7b02074196f83963e2e63dc404d2d83"
-  integrity sha512-s/YvQ6LpO/VdKQIEYMgwfpadsLolEAcpdBnL32FRyf2oo9T29MWHXTDQ4FL9FRcsdfgezvT3fgGkclMWhksO/Q==
+"@storybook/html-vite@10.6.10":
+  version "10.6.10"
+  resolved "https://registry.yarnpkg.com/@storybook/html-vite/-/html-vite-10.6.10.tgz#91072d645c54f9a87db247d41b32d6721b150cc9"
+  integrity sha512-qIOtY6oeTgIiBCdq8eUNXO6QcJTixwCWHM7jfOCBDqwJe/aTALrrR5Km3/7JTd4PheYya4hkw1uMrhSB1aTAwQ==
   dependencies:
-    "@storybook/builder-vite" "10.6.2"
-    "@storybook/html" "10.6.2"
+    "@storybook/builder-vite" "10.6.10"
+    "@storybook/html" "10.6.10"
 
-"@storybook/html@10.6.2":
-  version "10.6.2"
-  resolved "https://registry.yarnpkg.com/@storybook/html/-/html-10.6.2.tgz#46098016ea8457a3083cb1269ccb0aa576b09b9b"
-  integrity sha512-iGDnL8nhnFXS6ns4hMq5u1kYzrVZgRSaN5FIL06uOnxwJ6zeABKHVeUTfvgtoxaAfB+Zag7FClr5f1tSub8oig==
+"@storybook/html@10.6.10":
+  version "10.6.10"
+  resolved "https://registry.yarnpkg.com/@storybook/html/-/html-10.6.10.tgz#081c8caf36e16710b61f4d635e4d140be0ab5659"
+  integrity sha512-MmBZOKb5wo/aKO0/HTgOriVLXBT2wy6lqT1X2+Qf81bRhSpYtTxltEv3qKw5cAGgfhcuqQWXAt7Z7OvidRLB3Q==
   dependencies:
     "@storybook/global" "^5.0.0"
     ts-dedent "^2.0.0"
@@ -2725,10 +2725,10 @@
   resolved "https://registry.yarnpkg.com/@storybook/icons/-/icons-2.1.0.tgz#edfc2450a39c5e780f28c6cbc49acd7bff59b41a"
   integrity sha512-Fxh9vYpX9bQqFeHRiY8h2ApeRGDzRSMLwJwNZ/AIRqnyOKHxRKL+yFe+ctEkVJmuptRE9u1Hrn8ZZNHyfDKKNg==
 
-"@storybook/react-dom-shim@10.6.2":
-  version "10.6.2"
-  resolved "https://registry.yarnpkg.com/@storybook/react-dom-shim/-/react-dom-shim-10.6.2.tgz#863ffe89bad54ef16e4bf01af536137577e8365b"
-  integrity sha512-k0262Vqxjk3wHeg3g/QO/ENDrkC7kkbuwsFSXOdYr7Sl888tsF1DAS7uQ/gr+s/BRz1FLYRX7wBY3smEUV4MJg==
+"@storybook/react-dom-shim@10.6.10":
+  version "10.6.10"
+  resolved "https://registry.yarnpkg.com/@storybook/react-dom-shim/-/react-dom-shim-10.6.10.tgz#e62439c36f8aea206a8ec83ceff6d3f525c79e41"
+  integrity sha512-Rit2fFgyH2Tb+Btfd+bQ6CxeE5CXAzZMLs38o3itAP33FyaoFCL27n9fCExoB4hx4c5udYk+OS34IdKY2WNI7Q==
 
 "@testing-library/dom@^10.4.1":
   version "10.4.1"
@@ -4141,10 +4141,10 @@ chokidar@^3.3.1, chokidar@^3.5.1, chokidar@^3.5.2:
   optionalDependencies:
     fsevents "~2.3.2"
 
-chromatic@^18.0.1:
-  version "18.2.0"
-  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.2.0.tgz#c5ba7b6dc03f9c5e1e331b93c634e2a1cefbe5bd"
-  integrity sha512-xyTKDhBQPDd4qrsXhJK7GAJyIStpRoSTs4b7EtPyliSL0luej3DcqkeCZ9osHxbiLXiViNyWfMxo5Xgzejex8A==
+chromatic@^18.12.1:
+  version "18.19.1"
+  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.19.1.tgz#ad803be6da9c87a412002923f36a2736c316f853"
+  integrity sha512-ejQXqLqce09Wb1SagdT9/lKKD1nntX2g6Y8ZonBl9y8RftjOTgP22lYmQLHJU0dYssGLWt+PjymlQIM4khAIqw==
   dependencies:
     semver "^7.3.5"
 
@@ -9274,10 +9274,10 @@ stop-iteration-iterator@^1.1.0:
     es-errors "^1.3.0"
     internal-slot "^1.1.0"
 
-storybook@10.6.2:
-  version "10.6.2"
-  resolved "https://registry.yarnpkg.com/storybook/-/storybook-10.6.2.tgz#317b3e942896dc9f10a114ae7a88d75c81e48d70"
-  integrity sha512-qHDINMiapxFUxYb+xC3j8u7Y+85X3u+/PlytE/wmnyg+bU0agCW3jUmWP4vIh2MioO2jTK/2B3Lcw6IpRFzQBA==
+storybook@10.6.10:
+  version "10.6.10"
+  resolved "https://registry.yarnpkg.com/storybook/-/storybook-10.6.10.tgz#61ae1cd0cf1cc714df42826564389916f2b38f15"
+  integrity sha512-WYwBuVXbSwCc4sGlF9UBQK5PUjhhMj6Ifp0LtgKpPwvVE5R/G/F0Z0KvnuH5pxKaeds52NeW6TuO2Qu4RYIdpQ==
   dependencies:
     "@storybook/global" "^5.0.0"
     "@storybook/icons" "^2.0.2"
