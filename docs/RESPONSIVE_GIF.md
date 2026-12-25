@@ -7,7 +7,7 @@ Generates `docs/assets/d3-milestones-responsive.gif` from the Vikings Storybook 
 Install project dependencies:
 
 ```bash
-yarn install
+pnpm install
 ```
 
 Install Google Chrome and ImageMagick. On macOS:
@@ -29,25 +29,25 @@ Set `CHROME_PATH` when Chrome uses another location.
 Start Storybook on port 6007:
 
 ```bash
-yarn storybook --port 6007
+pnpm storybook --port 6007
 ```
 
 Run the generator in another terminal:
 
 ```bash
-yarn gif:responsive
+pnpm gif:responsive
 ```
 
 Pass a path to preserve the current GIF for comparison:
 
 ```bash
-yarn gif:responsive docs/assets/d3-milestones-responsive-new.gif
+pnpm gif:responsive docs/assets/d3-milestones-responsive-new.gif
 ```
 
 Set `STORYBOOK_URL` when Storybook uses another origin:
 
 ```bash
-STORYBOOK_URL=http://127.0.0.1:7007 yarn gif:responsive
+STORYBOOK_URL=http://127.0.0.1:7007 pnpm gif:responsive
 ```
 
 ## Capture settings

@@ -5,7 +5,7 @@
 node_modules/
 npm-debug.log
 .vscode
-yarn.lock
+pnpm-lock.yaml
 .source.*.html
 build/*.zip
 example/

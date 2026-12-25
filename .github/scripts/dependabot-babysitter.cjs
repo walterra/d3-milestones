@@ -6,7 +6,7 @@ const REPO = process.env.GITHUB_REPOSITORY;
 const DRY_RUN = process.env.DRY_RUN === 'true';
 const OWNER = REPO.split('/')[0];
 const REQUIRED_CHECK = 'ui-test';
-const ALLOWED_FILES = new Set(['package.json', 'yarn.lock']);
+const ALLOWED_FILES = new Set(['package.json', 'pnpm-lock.yaml']);
 const STALE_CONFLICT_DAYS = 7;
 const ISSUE_TITLE = 'Dependabot babysitter status';
 const HUMAN_LABEL = 'needs-human';

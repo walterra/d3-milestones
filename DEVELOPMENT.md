@@ -8,8 +8,8 @@
   - Update milestones example in `/src/stories/assets/milestones.json`.
   - `git commit -m "Bump version to <version-number>. ..."`
   - `git tag <version-number>`
-  - `yarn build-storybook`
-  - `yarn deploy-storybook`
+  - `pnpm build-storybook`
+  - `pnpm deploy-storybook`
   - `git push origin main`
   - `git push --tags`
   - `npm publish`

@@ -17,7 +17,7 @@ If you're using `d3-milestones` out in the wild I'd love to see what you came up
 
 ## Installing
 
-`yarn add d3-milestones`.
+`pnpm add d3-milestones`.
 
 The most quick way to get going is to use `unpkg.com` as a CDN to include the library directly into your HTML file.
 

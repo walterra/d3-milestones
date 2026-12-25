@@ -30,11 +30,14 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
           fetch-depth: 0
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
           node-version-file: '.nvmrc'
-          cache: "yarn"
+          cache: "pnpm"
 
       - name: Upgrade npm for OIDC support
         run: npm install -g npm@11
@@ -45,17 +48,17 @@ jobs:
           sudo Xvfb -ac :99 -screen 0 1280x1024x24 > /dev/null 2>&1 &
 
       - name: Install Dependencies
-        run: yarn install --frozen-lockfile
+        run: pnpm install --frozen-lockfile
 
       - name: Run Tests
         run: |
           export DISPLAY=:99
-          yarn test
+          pnpm test
 
       - name: Get Release Version
         id: release-version
         run: |
-          yarn changeset status --output=release.json 2>/dev/null || true
+          pnpm changeset status --output=release.json 2>/dev/null || true
           if [ -f release.json ]; then
             VERSION=$(jq -r '.releases[0].newVersion // empty' release.json)
             rm release.json
@@ -74,9 +77,9 @@ jobs:
         uses: changesets/action@v1
         with:
           title: ${{ steps.release-version.outputs.title }}
-          publish: yarn release
+          publish: pnpm release
           createGithubReleases: true
-          version: yarn version-packages
+          version: pnpm version-packages
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
           DISPLAY: :99
@@ -97,5 +100,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          yarn build-storybook
-          yarn deploy-storybook
+          pnpm build-storybook
+          pnpm deploy-storybook
