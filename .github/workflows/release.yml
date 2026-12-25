@@ -74,14 +74,14 @@ jobs:
 
       - name: Create Release Pull Request or Publish
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
-          title: ${{ steps.release-version.outputs.title }}
-          publish: pnpm release
-          createGithubReleases: true
-          version: pnpm version-packages
+          github-token: ${{ steps.app-token.outputs.token }}
+          pr-title: ${{ steps.release-version.outputs.title }}
+          publish-script: pnpm release
+          create-github-releases: true
+          version-script: pnpm version-packages
         env:
-          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
           DISPLAY: :99
 
       - name: Upload Release Assets
