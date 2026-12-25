@@ -7,16 +7,16 @@ This is important: Before contributing a PR, check in with the maintainer. Comme
 
 1. Fork the repository
 2. Clone your fork
-3. Install dependencies: `yarn install`
+3. Install dependencies: `pnpm install`
 4. Create a branch for your feature/fix
 
 ## Development
 
-- Build: `yarn build`
-- Start dev server: `yarn start` or `yarn watch`
-- Run tests: `yarn test`
-- Run linter: `yarn lint` (use `yarn lint --fix` to auto-fix)
-- Storybook: `yarn storybook`
+- Build: `pnpm build`
+- Start dev server: `pnpm start` or `pnpm watch`
+- Run tests: `pnpm test`
+- Run linter: `pnpm lint` (use `pnpm lint --fix` to auto-fix)
+- Storybook: `pnpm storybook`
 
 ## Making Changes
 
@@ -34,7 +34,7 @@ This is important: Before contributing a PR, check in with the maintainer. Comme
 When you make a change that should be released, run:
 
 ```bash
-yarn changeset
+pnpm changeset
 ```
 
 This will prompt you to:
@@ -56,8 +56,8 @@ The changeset file will be committed with your PR.
 ## Pull Requests
 
 - Create a PR with a clear description
-- Ensure all tests pass (`yarn test`)
-- Ensure linting passes (`yarn lint`)
+- Ensure all tests pass (`pnpm test`)
+- Ensure linting passes (`pnpm lint`)
 - Include a changeset if the change should be released
 - Reference any related issues
 

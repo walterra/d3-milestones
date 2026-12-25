@@ -17,7 +17,7 @@ Releases are fully automated using:
 When making changes that should be released:
 
 ```bash
-yarn changeset
+pnpm changeset
 ```
 
 This prompts you to:
@@ -36,7 +36,7 @@ Commit the generated changeset file with your PR.
 git checkout -b feature/my-feature
 
 # Add changeset
-yarn changeset
+pnpm changeset
 # Select: minor
 # Summary: "Add support for custom time formats"
 
@@ -71,8 +71,8 @@ git push
 ### Manual Release (Emergency)
 
 ```bash
-yarn version-packages  # Update versions
-yarn release           # Build, test, and publish
+pnpm version-packages  # Update versions
+pnpm release           # Build, test, and publish
 ```
 
 ## Initial Setup
@@ -138,7 +138,7 @@ Verify the release process works:
 
 ```bash
 # Create test changeset
-yarn changeset
+pnpm changeset
 # Select: patch
 # Summary: "Test release workflow"
 
@@ -224,14 +224,14 @@ package.json
 
 ```bash
 # Development
-yarn build              # Build the library
-yarn test               # Run all tests
-yarn lint               # Lint code
+pnpm build              # Build the library
+pnpm test               # Run all tests
+pnpm lint               # Lint code
 
 # Release
-yarn changeset          # Add a changeset
-yarn version-packages   # Update versions (automated)
-yarn release            # Publish to npm (automated)
+pnpm changeset          # Add a changeset
+pnpm version-packages   # Update versions (automated)
+pnpm release            # Publish to npm (automated)
 ```
 
 ## References

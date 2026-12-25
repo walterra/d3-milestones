@@ -4,28 +4,28 @@ Provides repository guidance for coding agents.
 
 ## Build Commands
 
-- Build: `yarn build`
-- Start dev server: `yarn start` or `yarn watch`
-- Storybook: `yarn storybook`
+- Build: `pnpm build`
+- Start dev server: `pnpm start` or `pnpm watch`
+- Storybook: `pnpm storybook`
 
 ## Test Commands
 
-- All tests: `yarn test`
-- Jest tests only: `yarn test-jest`
-- Single Jest test: `yarn jest src/path/to/file.test.js`
-- Karma tests: `yarn test-karma`
-- Watch tests: `yarn test-watch`
+- All tests: `pnpm test`
+- Jest tests only: `pnpm test-jest`
+- Single Jest test: `pnpm jest src/path/to/file.test.js`
+- Karma tests: `pnpm test-karma`
+- Watch tests: `pnpm test-watch`
 
 ## Lint Commands
 
-- Lint code: `yarn lint`
-- Try `yarn lint --fix` before fixing linting errors manually
+- Lint code: `pnpm lint`
+- Try `pnpm lint --fix` before fixing linting errors manually
 
 ## Release Commands
 
-- Add changeset: `yarn changeset`
-- Version packages: `yarn version-packages`
-- Publish release: `yarn release`
+- Add changeset: `pnpm changeset`
+- Version packages: `pnpm version-packages`
+- Publish release: `pnpm release`
 
 ## Code Style Guidelines
 
@@ -34,7 +34,7 @@ Provides repository guidance for coding agents.
 - Write Jest tests for new functionality
 - Use kebab-case for public filenames and leading underscores for internal modules
 - Follow D3.js conventions and API patterns
-- Add changeset for all user-facing changes (`yarn changeset`)
+- Add changeset for all user-facing changes (`pnpm changeset`)
 - Keep code backward compatible when possible
 
 ## Architecture Overview
@@ -93,7 +93,7 @@ Uses Changesets with automated GitHub Actions workflow. See [docs/RELEASE_PROCES
 
 ## Changesets
 
-**Do NOT use `yarn changeset`** - it's interactive. Create files directly:
+**Do NOT use `pnpm changeset`** - it's interactive. Create files directly:
 
 ```markdown
 # .changeset/<descriptive-name>.md
