@@ -33,6 +33,29 @@ function tapToConsole(stream) {
   return stream;
 }
 
-tapToConsole(tape.createStream());
+/*
+ * Creating the output stream starts the tape run loop. tape.js loads before
+ * the test files, so if the harness is created at load time, the run loop
+ * fires with zero tests registered, prints the "# ok" summary before
+ * karma-tap wraps console.log, and closes the harness. Tests registered
+ * afterwards never run and karma-tap captures nothing, so the browser sits
+ * idle until karma's 30s no-activity timeout kills it ("No tests found").
+ * Create the stream at the first test registration instead: registrations
+ * complete synchronously within that script's evaluation, before the run
+ * loop fires.
+ */
+function lazyStreamTape(tapeModule) {
+  var started = false;
 
-module.exports = _test(tape);
+  function lazyTape() {
+    if (!started) {
+      started = true;
+      tapToConsole(tapeModule.createStream());
+    }
+    return tapeModule.apply(this, arguments);
+  }
+
+  return lazyTape;
+}
+
+module.exports = _test(lazyStreamTape(tape));
