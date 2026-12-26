@@ -1,5 +1,11 @@
 ## [`main`](https://github.com/walterra/d3-milestones/tree/main)
 
+## 2.0.1
+
+### Patch Changes
+
+- 1ed26eb: Migrate tooling from yarn 1 to pnpm 10
+
 ## 2.0.0
 
 ### Major Changes
